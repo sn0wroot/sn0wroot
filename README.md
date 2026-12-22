@@ -14,6 +14,7 @@
 | Проект | Описание | Технологии |
 |---|---|---|
 | [Portfolio](https://github.com/sn0wroot/forma-portfolio) · [Открыть сайт ↗](https://sn0wroot.github.io/forma-portfolio/) | Личное портфолио с проектами, направлением работы и контактами | HTML · CSS · JavaScript |
+| [LabDesk](https://github.com/sn0wroot/labdesk-cloudflare) · [Демо ↗](https://labdesk-miniapp-7c4e.legendakaide.workers.dev/) | Веб-кабинет заказов с выбором тарифа, загрузкой файлов и просмотром заказов. Исходники приватны. | Cloudflare Workers · Web |
 | [DZEN](https://github.com/sn0wroot/dzen) · [Открыть сайт ↗](https://sn0wroot.github.io/dzen/) | Сайт парикмахерской студии: каталог услуг, подбор ухода, форма записи и админ-панель | HTML · CSS · JavaScript |
 | [Pamytniki](https://github.com/sn0wroot/Pamytniki) · [Открыть сайт ↗](https://sn0wroot.github.io/Pamytniki/) | Сайт мастерской «Память и К» в Кобрине: каталог памятников, материалы, услуги и контакты | HTML · CSS · JavaScript |
 | [booking_bot](https://github.com/sn0wroot/booking_bot) | Telegram-бот для записи клиентов на консультации и услуги | Python |
@@ -42,7 +43,7 @@
 
 ## Контакты
 
-- Telegram: [@sn0wroot](https://t.me/@sn0wroot
+- Telegram: [@sn0wroot](https://t.me/sn0wroot)
 - GitHub: [github.com/sn0wroot](https://github.com/sn0wroot)
 
 <div align="center"><sub>Открыт к интересным проектам и сотрудничеству.</sub></div>
