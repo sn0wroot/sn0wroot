@@ -17,6 +17,9 @@
 | [LabDesk](https://github.com/sn0wroot/labdesk-cloudflare) · [Демо ↗](https://labdesk-miniapp-7c4e.legendakaide.workers.dev/) | Веб-кабинет заказов с выбором тарифа, загрузкой файлов и просмотром заказов. Исходники приватны. | Cloudflare Workers · Web |
 | [DZEN](https://github.com/sn0wroot/dzen) · [Открыть сайт ↗](https://sn0wroot.github.io/dzen/) | Сайт парикмахерской студии: каталог услуг, подбор ухода, форма записи и админ-панель | HTML · CSS · JavaScript |
 | [Pamytniki](https://github.com/sn0wroot/Pamytniki) · [Открыть сайт ↗](https://sn0wroot.github.io/Pamytniki/) | Сайт мастерской «Память и К» в Кобрине: каталог памятников, материалы, услуги и контакты | HTML · CSS · JavaScript |
+| [Contour House](https://github.com/sn0wroot/contour-house) · [Демо ↗](https://sn0wroot.github.io/contour-house/) | Лендинг архитектурной студии с галереей интерьеров и описанием подхода. Дизайн-концепт. | HTML · CSS · JavaScript |
+| [Fieldnote Roasters](https://github.com/sn0wroot/fieldnote-roasters) · [Демо ↗](https://sn0wroot.github.io/fieldnote-roasters/) | Лендинг кофейной обжарки с фильтрами каталога и демо-корзиной. Дизайн-концепт. | HTML · CSS · JavaScript |
+| [Signalpane](https://github.com/sn0wroot/signalpane-analytics) · [Демо ↗](https://sn0wroot.github.io/signalpane-analytics/) | Продуктовый лендинг аналитической платформы с интерактивным графиком. Дизайн-концепт. | HTML · CSS · JavaScript |
 | [booking_bot](https://github.com/sn0wroot/booking_bot) | Telegram-бот для записи клиентов на консультации и услуги | Python |
 | [Schedule](https://github.com/sn0wroot/Schedule) | iOS-приложение расписания для студентов БрГТУ. Work in progress | Swift |
 | [LOCcounter](https://github.com/sn0wroot/LOCcounter) | Репозиторий с C#-скриптами и утилитами | C# |
